@@ -1,0 +1,70 @@
+========================== ANGGOTA KELOMPOK UAS PBO : ==========================
+MUHAMMAD GHIFARI GILBRAN (2410631170063) 
+ANWA AL GHIFARY DAFITO (2410631170009)
+MUHAMMAD ARYA FAIZ ABDILLAH  (2410631170154)
+MUHAMMAD ZAMY ALFIANSYAH (2410631170040)
+
+Aplikasi yang kami buat bernama SIMAKOS yaitu singkatan dari SISTEM MANAJEMEN KOST.
+yang dimana sistem ini berfungsi agar seorang pemilik kost dapat lebih mudah mengelola kost-kostan nya.
+
+======== Fitur Fitur ========
+
+========== FITUR ADMIN
+1. Halaman Login
+Berisi form untuk memasukkan username dan password.
+Terdapat tombol “Login” untuk masuk ke sistem
+
+2. Dashboard Admin
+Menampilkan ringkasan informasi penting seperti jumlah kamar, dan jumlah kamar kosong.
+
+3. Halaman Data Kamar
+Berisi daftar seluruh kamar lengkap dengan nomor, tipe, harga, dan status (tersedia/terisi).
+
+4. Halaman Data Penyewa
+Menampilkan data lengkap penyewa kost yang terdaftar.
+
+5. Halaman Transaksi
+Menampilkan daftar transaksi pembayaran.
+
+6.Halaman Keuangan
+Untuk menampilkan pembayaran sesuai bulan, dan meilhat pendapatan di bulan tersebut.
+
+7. Halaman Pendaftaran Kost (Penyewa)
+Berisi form pendaftaran bagi penyewa baru yang ingin menyewa kamar.
+
+8. Halaman Komentar
+Untuk menampilkan laporan dari para penghuni kost.
+
+
+========== FITUR USER
+1. Halaman Login
+Berisi form untuk memasukkan username dan password.
+Terdapat tombol “Login” untuk masuk ke sistem
+
+2. Dashboard User
+Menampilkan ringkasan informasi user.
+
+3. Halaman Data Kamar
+Berisi data kamar yang ditempati oleh user tersebut, sperti fasilitas, harga sewa, dll.
+
+4. Halaman Data Penyewa
+Menampilkan data lengkap penyewa kost yang login menggunakan akun tersebut.
+
+5. Halaman Transaksi
+Untuk melakukan transaksi pembayaran kost.
+
+6. Halaman Komentar
+Untuk membuat laporan kepada pemilik kost, misal seperti "pak, atap kost nomor 1 bocor".
+
+
+
+
+======== Konsep OOP Yang Digunakan ========
+1. Encapsulation
+2. Inheritance
+3. Polymorphism
+4. Abstraction
+
+
+
+============================================================================================
